@@ -138,8 +138,8 @@ Flood-Detection---Satellite-Images/
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/mythreyareddyannadi/Flood-Detection-Using-Satellite-Images.git
+cd Flood-Detection-Using-Satellite-Images
 
 # 2. Create and activate/use Python 3.12 virtual environment
 py -3.12 -m venv .venv
